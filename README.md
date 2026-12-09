@@ -12,7 +12,7 @@ Aplikasi inventaris dan pemrosesan pesanan e-commerce berbasis Python 3.12 untuk
 
 ## Struktur Folder
 
-```text
+
 capstone_project/
 ├── models/
 │   ├── __init__.py
@@ -35,6 +35,3 @@ capstone_project/
 
 * Tempat video demo: `[isi tempat / link video demo di sini]`
 
-```
-
-```
