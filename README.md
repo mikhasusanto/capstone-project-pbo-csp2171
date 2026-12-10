@@ -6,9 +6,9 @@ Aplikasi inventaris dan pemrosesan pesanan e-commerce berbasis Python 3.12 untuk
 
 ## Anggota Kelompok & Pembagian Tugas
 
-- **Mikha Andrea Timothy Susanto (250211060067)**: `models/base.py` (`PaymentGateway` ABC), `models/domain.py` (`CreditCardPayment`, `EWalletPayment`, enkapsulasi & validasi harga/stok produk, composition `Order`–`OrderItem`, aggregation `Order`–`Customer`–`Product`, `@classmethod`, `@staticmethod`), serta `main.py` & alur demo utama
+- **Mikha Andrea Timothy Susanto (250211060067)**: `models/base.py` (`PaymentGateway` ABC), `models/domain.py` (`CreditCardPayment`, `EWalletPayment`, enkapsulasi & validasi harga/stok produk, composition `Order`–`OrderItem`, aggregation `Order`–`Customer`–`Product`, `@classmethod`, `@staticmethod`), `models/services.py`, serta `main.py` & alur demo utama
 - **Brian Junianto Kabo (250211060032)**: `exceptions/custom_exceptions.py` (hirarki custom exception) & pengecekan validasi/edge case pada domain
-- **Gilbert Ulag (250211060060)**: `storage/persistence.py` (baca/tulis JSON pakai `pathlib.Path` dan `json`), `data/app_data.json`, & integrasi penyimpanan di `models/services.py`
+- **Gilbert Ulag (250211060060)**: `storage/persistence.py` (baca/tulis JSON pakai `pathlib.Path` dan `json`) & `data/app_data.json`
 
 ## Struktur Folder
 
