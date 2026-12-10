@@ -1,0 +1,41 @@
+{
+  "products": [
+    {
+      "sku": "P001",
+      "name": "Laptop Gaming 15 Inch",
+      "price": 12500000.0,
+      "stock": 200
+    },
+    {
+      "sku": "P002",
+      "name": "Mouse Wireless",
+      "price": 150000.0,
+      "stock": 500
+    },
+    {
+      "sku": "P003",
+      "name": "Keyboard Mekanik",
+      "price": 450000.0,
+      "stock": 300
+    },
+    {
+      "sku": "P004",
+      "name": "Headset Bluetooth (Diskon 20%)",
+      "price": 400000.0,
+      "stock": 150
+    }
+  ],
+  "customers": [
+    {
+      "customer_id": "C001",
+      "name": "Budi Santoso",
+      "email": "budi.santoso@example.com"
+    },
+    {
+      "customer_id": "C002",
+      "name": "Siti Rahma",
+      "email": "siti.rahma@example.com"
+    }
+  ],
+  "orders": []
+}
