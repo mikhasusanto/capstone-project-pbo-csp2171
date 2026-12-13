@@ -33,5 +33,5 @@ capstone_project/
 
 ## Video Demo
 
-* Tempat video demo: `[isi tempat / link video demo di sini]`
+* Tempat video demo: `[https://drive.google.com/file/d/1aqn8tvK881kOhc5dUpUgxJI1wPXJVK_V/view?usp=sharing]`
 
